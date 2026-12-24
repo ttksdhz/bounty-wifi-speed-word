@@ -1,0 +1,1 @@
+{"description":"make.fun entry: one word for your Wi-Fi speed right now, plus a punchy note","license":"MIT","main":"main.ts","name":"bounty-wifi-speed-word","scripts":{"generate":"node generator.js","start":"node main.ts"},"type":"module","version":"1.0.0"}
